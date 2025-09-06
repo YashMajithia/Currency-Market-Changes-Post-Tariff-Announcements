@@ -31,7 +31,7 @@ Using **Yahoo Finance data**, the study compares exchange rate movements across 
 
 ---
 
-## 📈 Example Results (replace X.X with real values)  
+## 📈 Results  
 
 | Date       | Event Description                           | USD/EUR | USD/JPY | USD/GBP | USD/CAD | USD/CHF |
 | ---------- | ------------------------------------------- | ------- | ------- | ------- | ------- | ------- |
